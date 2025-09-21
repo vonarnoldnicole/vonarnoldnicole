@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Nicole 👋  
 
-<!--
-**vonarnoldnicole/vonarnoldnicole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a versatile generalist with experience across business development, operations, and data-driven projects.  
+I enjoy taking ideas from insight to execution and creating impact across both strategic initiatives and everyday tasks.  
 
-Here are some ideas to get you started:
+### 🌟 Highlights  
+- Experience in startups and scale-ups (Customer Success, Partner Management, Operations)  
+- Process mining and data analysis projects at Scania  
+- Organized a 400+ attendee tech event with META, KPMG & Khora
+- KPMG TechAcademy 
+- Bachelor’s degree in Business Administration & Digital Management (CBS)  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What you’ll find here  
+This profile showcases selected projects from my studies and professional journey, including:  
+- A machine learning project from my coursework  
+- My bachelor thesis  
+
+---
+
+Connect with me on LinkedIn www.linkedin.com/in/nicole-von-arnold
